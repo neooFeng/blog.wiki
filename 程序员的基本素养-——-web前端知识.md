@@ -1,9 +1,6 @@
-### 语言学习
-前端知识入门很简单，熟悉下基本的html、css、javascript语法，然后写几个demo网页就可以了。  
-推荐学习资料[developer.mozilla](https://developer.mozilla.org/zh-CN/docs/Learn)，或者[w3school](http://www.w3school.com.cn/)（这个网站可以边学边练，对新人比较友好）  
-
-### 语言进阶
-能写基本网页之后就是大量犯错误的时间了，这时候一定要学习以下知识：
+> Tip：阅读本文需要掌握html、css、javascript语法，并能独立完成带有网络交互功能的网页。   
+  
+### 神奇的前端
 * **HTML/CSS 布局**  
 个人觉得CSS布局是检验一个程序员是否有合理编码习惯的好方式，很多老人写的CSS依旧是凌乱不堪毫无章法，很难想象他们能写好后端代码。推荐学习：
   1. [布局技巧](http://zh.learnlayout.com/)
