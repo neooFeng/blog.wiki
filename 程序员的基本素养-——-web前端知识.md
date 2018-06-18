@@ -6,14 +6,14 @@
   1. [布局技巧](http://zh.learnlayout.com/)
   2. [bootstrap](http://v3.bootcss.com/)
   3. [语言规范](http://codeguide.co/)、[语言规范（Google）](https://google.github.io/styleguide/htmlcssguide.html)  
-     （要求知识点：盒模型、各种position的意义、float、fix等布局的优缺点）
+     （要求掌握知识点：盒模型、各种position的意义、float、fix等布局的优缺点）
 
 * **JavaScript 精粹**  
 JavaScript是一门非常棒的语言，语法简单，使用灵活，它是一位[大神](http://www.ruanyifeng.com/blog/2011/06/birth_of_javascript.html)仅用了10天发明出来的语言，所以难免也有一些不尽人意的地方。[JavaScript The Right Way](http://jstherightway.org/zh-cn/)应该是全世界最好的学习JS的地方了，里面有太多的干货，千万不要错过里面的任何一句话。  
 
 * **CSS 编程思想**  
 一个人写代码是不是真的厉害，我觉得看他使用不同语言的时候，尤其是使用一门新语言的时候，是否还能写出符合语言编程范式、充满设计感的代码就可以了。以前我以为CSS这种语言，应该不存在什么编程思想，直到我看到下面这个教程，才发现真是“编程思想无国界”~~    
-[Scalable and Modular Architecture for CSS](https://smacss.com/book/)这篇文章展示了如何将抽象、继承等编程思想应用到CSS这门不算编程语言的语言中，使人拍案叫绝。
+[Scalable and Modular Architecture for CSS](https://smacss.com/book/)这篇文章展示了如何将抽象、继承等编程思想应用到CSS这门不算编程语言的语言中，令人拍案叫绝。
 
 ### 响应式网站开发
 **目前比较主流的实现响应式网站开发的方法有两种：**
