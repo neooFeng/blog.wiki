@@ -13,7 +13,7 @@
 个人觉得CSS布局是检验一个程序员是否有合理编码习惯的好方式，很多老人写的CSS依旧是凌乱不堪毫无章法，很难想象他们能写好后端代码。推荐学习：
   1. [布局技巧](http://zh.learnlayout.com/)
   2. [bootstrap](http://v3.bootcss.com/)
-  3. [语言规范](http://codeguide.co/)、[语言规范（Google）](https://google.github.io/styleguide/htmlcssguide.html)  
+  3. [编码规范（@mdo）](http://codeguide.co/)、[编码规范（Google）](https://google.github.io/styleguide/htmlcssguide.html)  
      （要求掌握知识点：盒模型、各种position的意义、float、fix等布局的优缺点）
 
 * **JavaScript 精粹**  
